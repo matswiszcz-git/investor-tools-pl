@@ -1,5 +1,9 @@
 # Repository agent guidance
 
+## Wspólny kontrakt wykonawczy — obowiązkowy
+
+Przed pracą przeczytaj `docs/AGENT_EXECUTION_CONTRACT.md`. Dotyczy wszystkich agentów i harnessów: P1/P2/P3, DLACZEGO + DOWÓD, praca właściciela = niewykonane. Przed handoff uruchom `scripts/agent-handoff-gate.mjs` zgodnie z kontraktem. Nie osłabia zasad tego repo.
+
 GitHub Actions minutes are a limited resource. Use scope-proportional validation and validate locally before pushing. Do not use Actions as a debugging loop; batch related changes. A green check for an older SHA is never evidence for a newer SHA.
 
 - Documentation-only: do not run the full suite or production build unless documentation tooling changed.
